@@ -1,0 +1,1 @@
+It is highly recommendet, to use https for a secured connection to the backend and a MUST HAVE for the frontend, because things like the camera are only accesible over https.
