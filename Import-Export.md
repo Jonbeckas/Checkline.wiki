@@ -8,3 +8,8 @@ test,user,1234,test@test,Admin;lol
 
 - The groups are seperated by a semicolon
 - Groups that does not exist on the import process are ignored
+- Users that exists, are ignored
+
+
+# User Export
+Exports all user data, with censored passwords
