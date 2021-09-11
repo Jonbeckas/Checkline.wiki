@@ -1,3 +1,26 @@
+# From Release
+
+## Frontend.
+See the Configuration site, or the next step
+
+1. Download latest checkline-frontend-<version>.zip from the [releases](https://github.com/Jonbeckas/Checkline/releases)
+1. Unzip into the webserver root
+
+1. Configure web server
+```nginx
+location / {
+                try_files $uri$args $uri$args/ /index.html;
+        }
+
+```
+
+## Backend
+1. Download latest checkline-backend-<version>.zip from the [releases](https://github.com/Jonbeckas/Checkline/releases)
+1. unzip the downloaded file
+1. Run `npm install`
+
+ 
+
 # From Source
 ### Will be edited at major release 1.0
 
@@ -9,7 +32,6 @@
 - Change to frontend folder
 - Run `npm install`
 ### Change backend path
-- Change backendUrl in src/environments/environment.prod.ts
 - If you want to use the app not in the root directory in an webserver, also change src/index.html and set `<base href="/to/your/subdir">`.
 
 ### Build productive
