@@ -24,23 +24,23 @@ e.g.
     "password": "password",
     "database": "checkline"
   },
-  "jwtSecret": "fuckthispassword",
-  "port": 8000,
+  "jwtSecret": "fuckthispassword", //Password for jwt token, could be any secret string
+  "port": 8000, // backend port
   "runners": {
-    "states": [
+    "states": [ // all states a runner could have
       "Logged in",
       "Logged out",
       "Injured",
       "Injured logged out"
     ]
   },
-  "admin": {
+  "admin": { // default user that is automaticly generated
     "username": "admin",
     "firstname": "firstname",
     "name": "name"
   },
   "adminGroup": {
-    "name": "AdminGroup"
+    "name": "AdminGroup" // name for the default grgoup with the CENGIN_ADMIN permission
   }
 }
 
