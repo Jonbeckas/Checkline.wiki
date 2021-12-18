@@ -19,6 +19,8 @@ location / {
 1. unzip the downloaded file
 1. Run `npm install`
 
+**It is highly recommended to tunnel the backend tarffic over an reverse proxy with https support.**
+
  
 
 # From Source
