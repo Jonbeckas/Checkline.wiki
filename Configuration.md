@@ -24,7 +24,7 @@ e.g.
     "password": "password",
     "database": "checkline"
   },
-  "jwtSecret": "fuckthispassword", //Password for jwt token, could be any secret string
+  "jwtSecret": "atestpassword", //Password for jwt token, could be any secret string
   "port": 8000, // backend port
   "runners": {
     "states": [ // all states a runner could have
@@ -40,7 +40,7 @@ e.g.
     "name": "name"
   },
   "adminGroup": {
-    "name": "AdminGroup" // name for the default grgoup with the CENGIN_ADMIN permission
+    "name": "AdminGroup" // name for the default group with the CENGIN_ADMIN permission
   }
 }
 
