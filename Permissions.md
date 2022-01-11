@@ -23,6 +23,7 @@ CENGINE_IMPORTGROUPS| This user could import groups
 RUNNER_RUN| All users in this groups are listed as runners
 RUNNER_LIST| This users can list  all runners
 RUNNER_MODIY| This users can increase/decrease the amound of rounds and change the state of the runner
+RUNNER_SELF_OVERVIEW| This allows the runner to see some statistics about him
 
 ## Admin
 
