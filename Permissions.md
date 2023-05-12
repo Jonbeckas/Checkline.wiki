@@ -25,6 +25,7 @@ RUNNER_LIST| This users can list  all runners
 RUNNER_MODIY| This users can increase/decrease the amound of rounds and change the state of the runner
 RUNNER_SELF_OVERVIEW| This allows the runner to see some statistics about him
 RUNNER_CONSPICOUS| Allows to show conspicous runners
+RUNNER_EXPORT| Allow to export users
 
 ## Admin
 
