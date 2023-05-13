@@ -13,7 +13,7 @@ e.g.
 
 # Backend
 1. Open the `config.json` file
-1. Exmple Configuration
+1. Exmple Configuration (Remove the comments started with //)
 
 ```json
 {
@@ -32,7 +32,12 @@ e.g.
       "Logged out",
       "Injured",
       "Injured logged out"
-    ]
+    ],
+    "stations":[ // all stations
+        "station1",
+        "station2"
+    ],
+    "conspicousAfterSeconds": 30 // The seconds after which a user, is listed in the conspicous runner table
   },
   "admin": { // default user that is automaticly generated
     "username": "admin",
