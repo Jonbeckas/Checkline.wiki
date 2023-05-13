@@ -8,6 +8,7 @@ See the Configuration site, or the next step
 
 1. Configure web server
 ```nginx
+# nginx
 location / {
                 try_files $uri$args $uri$args/ /index.html;
         }
@@ -18,6 +19,8 @@ location / {
 1. Download latest checkline-backend-<version>.zip from the [releases](https://github.com/Jonbeckas/Checkline/releases)
 1. unzip the downloaded file
 1. Run `npm install`
+1. Edit configuration (See config section)
+1. start with `node ./main.js`
 
 **It is highly recommended to tunnel the backend tarffic over an reverse proxy with https support.**
 
