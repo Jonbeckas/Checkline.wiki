@@ -25,7 +25,7 @@ location / {
 ### Some deployment advices
 - **It is highly recommended to tunnel the backend tarffic over an reverse proxy with https support.**  host 
 - Hosting backend/ frontend on other subdomains is UNTESTED
-- Its recommendet to host the backend on a path of the frontends subdomain
+- Its recommendet to host the backend on a path of the frontends subdomain (Because of CORS)
 
 
  
