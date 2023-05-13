@@ -22,7 +22,11 @@ location / {
 1. Edit configuration (See config section)
 1. start with `node ./main.js`
 
-**It is highly recommended to tunnel the backend tarffic over an reverse proxy with https support.**
+### Some deployment advices
+- **It is highly recommended to tunnel the backend tarffic over an reverse proxy with https support.**  host 
+- Hosting backend/ frontend on other subdomains is UNTESTED
+- Its recommendet to host the backend on a path of the frontends subdomain
+
 
  
 
