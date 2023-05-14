@@ -1,5 +1,7 @@
 # From Release
 
+It recomendet to use nodeJS 18.X LTS
+
 ## Frontend.
 See the Configuration site, or the next step
 
