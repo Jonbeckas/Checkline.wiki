@@ -1,6 +1,6 @@
 # Frontend
 
-1. Open the `assets/config-prod.json` file
+1. Open the `assets/config/config-prod.json` file
 1. Set backendUrl to your backend url
 e.g.
 
@@ -10,6 +10,8 @@ e.g.
 }
 
 ```
+
+You could customize the welcome page under assets/welcome.html
 
 # Backend
 1. Open the `config.json` file
