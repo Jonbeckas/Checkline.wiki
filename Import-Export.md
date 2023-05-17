@@ -2,7 +2,7 @@
 You could import a table of users, stored in a comma (!) seperated .csv file
 ### Example:
 ```csv
-firstname,name,password,loginName,groups
+firstname,name,password,username,groups
 test,user,1234,test@test,Admin;lol
 ```
 
